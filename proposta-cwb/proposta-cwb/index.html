@@ -390,7 +390,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
       <div>
         <ol class="flow">
           <li><div><b>Catálogo para quem tem receita</b><span>Produtos com foto, composição, concentração e documentação, visíveis só para pacientes com prescrição válida.</span></div></li>
-          <li><div><b>Botão "Solicitar produto"</b><span>O paciente escolhe e confirma. A plataforma gera o pedido de importação no nome dele, já com receita e autorização da Anvisa.</span></div></li>
+          <li><div><b>Botão "Solicitar produto"</b><span>O paciente escolhe e confirma. A plataforma gera o pedido de importação no nome dele, já com receita e autorização da Anvisa. Na opção Completa, o pedido já chega pronto ao fim da consulta.</span></div></li>
           <li><div><b>Pagamentos separados</b><span>O produto é pago ao fornecedor ou importador parceiro, e a assessoria é paga à sua plataforma.</span></div></li>
           <li><div><b>Acompanhamento até a entrega</b><span>Status do pedido, rastreio e alertas de documentos, tudo no celular do paciente.</span></div></li>
         </ol>
@@ -442,11 +442,14 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <div class="mx" id="mx"></div>
     <div class="rv" style="margin-top:44px"><h3 style="font-size:clamp(24px,2.8vw,32px)">Módulos opcionais</h3></div>
     <div class="opt">
+      <div class="card rv" style="border:2px solid var(--or)"><b>Gravação das consultas</b><span>Todas as teleconsultas gravadas e guardadas com criptografia, acesso restrito e aceite do paciente antes de cada consulta. Disponível nas duas opções.</span><strong>R$ 3.000 + armazenamento</strong></div>
       <div class="card rv"><b>Identidade visual completa</b><span>Logotipo, paleta, tipografia e manual da marca Cannabis Livre.</span><strong>R$ 3.500</strong></div>
       <div class="card rv"><b>Validação de identidade automática</b><span>Integração com serviço de biometria e documento. O fornecedor cobra por verificação.</span><strong>R$ 2.500 + uso</strong></div>
       <div class="card rv"><b>Integração por API</b><span>Com importador ou transportadora que ofereça API. Valor por integração.</span><strong>R$ 3.000</strong></div>
       <div class="card rv"><b>Módulo farmácia parceira</b><span>Encaminhamento da receita, status do pedido e painel da farmácia.</span><strong>R$ 6.000</strong></div>
       <div class="card rv"><b>Apps nas lojas</b><span>Versões para Play Store e App Store, se no futuro fizer sentido estar nas lojas.</span><strong>Sob consulta</strong></div>
+      <div class="card rv"><b>Notificações por WhatsApp na Essencial</b><span>Lembretes e avisos de pedido pelo WhatsApp oficial, antes da evolução para a Completa.</span><strong>R$ 1.500</strong></div>
+      <div class="card rv"><b>Fluxo automático na Essencial</b><span>Receita digital integrada que já gera o pedido do produto ao fim da consulta.</span><strong>R$ 2.500</strong></div>
       <div class="card rv"><b>Teste de invasão independente</b><span>Realizado por empresa especializada em segurança.</span><strong>Orçamento do especialista</strong></div>
     </div>
   </div>
@@ -500,7 +503,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
         <li>CDN e proteção contra ataques DDoS</li><li>Certificado SSL/TLS em todos os endereços</li><li>Monitoramento de disponibilidade com alertas</li><li>Backups automáticos diários, mantidos por 30 dias</li><li>Plano de recuperação documentado, com teste de restauração</li><li>Atualizações de segurança mensais</li><li>SLA de disponibilidade de 99,5% (o do provedor de nuvem)</li><li>Atendimento: incidente crítico em até 4 horas, demais em até 1 dia útil</li>
       </ul></div>
       <div class="card rv"><h3>Segurança e LGPD</h3><ul>
-        <li>Criptografia em trânsito e em armazenamento</li><li>Autenticação em dois fatores para médicos e administradores</li><li>Controle de acesso por perfil e permissão</li><li>Logs e trilha de auditoria de acessos a dados de saúde</li><li>Gestão de consentimentos do paciente</li><li>Exportação e exclusão de dados, respeitando a retenção legal do prontuário</li><li>Plano de resposta a incidentes de segurança</li><li>Modelos de termos de uso e privacidade, para revisão do seu advogado</li>
+        <li>Criptografia em trânsito e em armazenamento</li><li>Autenticação em dois fatores para médicos e administradores</li><li>Controle de acesso por perfil e permissão</li><li>Logs e trilha de auditoria de acessos a dados de saúde</li><li>Aceite do paciente para a teleconsulta e para a gravação, como exige o CFM</li><li>Gestão de consentimentos do paciente</li><li>Exportação e exclusão de dados, respeitando a retenção legal do prontuário</li><li>Plano de resposta a incidentes de segurança</li><li>Modelos de termos de uso e privacidade, para revisão do seu advogado</li>
       </ul></div>
       <div class="card rv"><h3>Propriedade e independência</h3><ul>
         <li>Código-fonte desenvolvido para o projeto é 100% seu</li><li>Banco de dados sob seu controle e titularidade</li><li>Acesso ao repositório desde o primeiro dia</li><li>Entrega da documentação técnica e das credenciais</li><li>Lista de componentes e licenças de terceiros</li><li>Domínio e serviços em nome da sua empresa</li><li>Migração para outro fornecedor sem bloqueios</li>
@@ -545,7 +548,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
           <li>Gestão de pedidos com rastreio e avisos por e-mail</li>
           <li>Painel administrativo, LGPD e garantia de 90 dias</li>
         </ul>
-        <p><b style="color:#fff">Manutenção:</b> R$ 990/mês após a entrega · <b style="color:#fff">Evolução para a Completa:</b> R$ 22.000</p>
+        <p><b style="color:#fff">Manutenção:</b> R$ 990/mês após a entrega · <b style="color:#fff">Evolução para a Completa:</b> R$ 22.000 · <b style="color:#fff">Gravação das consultas:</b> + R$ 3.000</p>
       </div>
       <div class="plan best rv">
         <span class="tag t-gr">Opção 2 · Completa · Recomendada</span>
@@ -556,13 +559,15 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
           <li>Tudo da Essencial, mais:</li>
           <li>Vários médicos, com validação do CRM e agendas próprias</li>
           <li>Prontuário eletrônico e receita digital integrada</li>
+          <li>Fim da consulta: a receita já gera o pedido pronto para o paciente confirmar</li>
+          <li>Contato entre médico e paciente só pela plataforma, com dados ocultos</li>
           <li>Painéis do médico, do paciente, dos parceiros e admin</li>
           <li>Repasses aos médicos, comissões, estornos e conciliação</li>
           <li>Alertas de vencimento, lembretes e WhatsApp oficial</li>
           <li>Notificações no celular, relatórios e cadastro de lotes</li>
           <li>Autenticação em dois fatores, auditoria e três ambientes</li>
         </ul>
-        <p><b>Manutenção:</b> R$ 1.700/mês após a entrega</p>
+        <p><b>Manutenção:</b> R$ 1.700/mês após a entrega · <b>Gravação das consultas:</b> + R$ 3.000</p>
       </div>
     </div>
 
@@ -625,6 +630,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <div class="warnlist">
       <div class="card rv"><b>Validação jurídica do modelo</b><span>A adequação regulatória da operação é responsabilidade da contratante. Recomendamos um advogado especializado em saúde para validar o modelo, os termos de uso e a política de privacidade.</span></div>
       <div class="card rv"><b>Aprovação do gateway de pagamento</b><span>Antes de começar, a conta da sua empresa é submetida ao gateway escolhido, descrevendo a atividade de consultas e assessoria.</span></div>
+      <div class="card rv"><b>Remuneração dos médicos</b><span>Pelo Código de Ética Médica, o médico não pode ganhar com a venda do produto que prescreve. A plataforma paga um valor fixo por consulta, e o contrato com os médicos (incluindo a cláusula de contato só pela plataforma) fica com o seu advogado.</span></div>
       <div class="card rv"><b>Parceiros operacionais</b><span>Importadores, transportadoras e farmácia parceira (se houver) definem o que pode ser integrado por API e o que será feito pelo painel.</span></div>
       <div class="card rv"><b>Contas em nome da empresa</b><span>Domínio, nuvem, gateway e demais serviços serão abertos no nome da sua empresa, para que tudo fique sob o seu controle.</span></div>
     </div>
@@ -669,6 +675,10 @@ const S=[
   ['Agendas e agendamento',I,'Essencial: agenda de 1 médico; Completa: agendas individuais'],['Reagendamento de consultas',I],
   ['Teleconsulta por vídeo',T,'Nas duas opções; serviço de vídeo cobrado por uso'],
   ['Prontuário eletrônico com acesso restrito',P],['Integração com prescrição digital',T,'Na Completa; plataforma de receita digital com assinatura ICP-Brasil'],
+  ['Gravação das consultas',O,'Adicional de R$ 3.000 + armazenamento; com aceite do paciente, criptografia e acesso restrito'],
+  ['Receita gera o pedido do produto automaticamente',P,'O paciente revisa e confirma; ele pode recusar ou escolher outro fornecedor'],
+  ['Contato entre médico e paciente só pela plataforma',P,'Telefone e e-mail ocultos, conversa e retorno pela plataforma; a cláusula com os médicos fica no contrato da contratante. O paciente mantém acesso à própria receita'],
+  ['Comissão ao médico por produto prescrito',N,'Vedado pelo Código de Ética Médica; os médicos recebem valor fixo por consulta'],
   ['Histórico de atendimentos',I],['Lembretes automáticos',I,'Essencial: por e-mail; Completa: e-mail, WhatsApp e celular'],['Gestão financeira e repasses aos médicos',P,'Divisão automática de pagamento pelo gateway']]],
  ['Experiência de loja e operação',[
   ['Catálogo de produtos',I,'Acesso restrito a pacientes com prescrição, sem publicidade ao público'],
