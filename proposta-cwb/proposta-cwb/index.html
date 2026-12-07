@@ -443,7 +443,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <div class="mx" id="mx"></div>
     <div class="rv" style="margin-top:44px"><h3 style="font-size:clamp(24px,2.8vw,32px)">Módulos opcionais</h3></div>
     <div class="opt">
-      <div class="card rv" style="border:2px solid var(--or)"><b>Gravação das consultas</b><span>Todas as teleconsultas gravadas e guardadas com criptografia, acesso restrito e aceite do paciente antes de cada consulta. Disponível em todas as opções.</span><strong>R$ 3.000 (pagamento único) + armazenamento mensal por uso</strong></div>
+      <div class="card rv" style="border:2px solid var(--or)"><b>Gravação das consultas</b><span>Todas as teleconsultas gravadas e guardadas com criptografia, acesso restrito e aceite do paciente antes de cada consulta. Disponível em todas as opções.</span><strong>R$ 3.000 (pagamento único) + ≈ R$ 2 a 3 por consulta gravada</strong></div>
       <div class="card rv"><b>Identidade visual completa</b><span>Logotipo, paleta, tipografia e manual da marca Cannabis Livre.</span><strong>R$ 3.500</strong></div>
       <div class="card rv"><b>Validação de identidade automática</b><span>Integração com serviço de biometria e documento. O fornecedor cobra por verificação.</span><strong>R$ 2.500 + uso</strong></div>
       <div class="card rv"><b>Integração por API</b><span>Com importador ou transportadora que ofereça API. Valor por integração.</span><strong>R$ 3.000</strong></div>
@@ -599,15 +599,16 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
         <h3>Custos de terceiros (em seu nome)</h3>
         <table class="stack"><thead><tr><th>Serviço</th><th>Cobrança</th><th>Quanto custa</th></tr></thead><tbody>
           <tr><td>Nuvem, banco e CDN</td><td>Mensal</td><td class="n">R$ 250 a 500 por mês</td></tr>
-          <tr><td>Vídeo da teleconsulta</td><td>Por minuto de uso</td><td class="n">≈ R$ 1 a 3 por consulta</td></tr>
-          <tr><td>Armazenamento das gravações</td><td>Mensal, por uso</td><td class="n">Poucos reais por mês no início</td></tr>
+          <tr><td>Vídeo da teleconsulta</td><td>Por minuto de uso</td><td class="n">Grátis até ≈ 160 consultas/mês; depois ≈ R$ 1,30 por consulta</td></tr>
+          <tr><td>Gravação das consultas (se contratada)</td><td>Por minuto gravado</td><td class="n">≈ R$ 2 a 3 por consulta</td></tr>
+          <tr><td>Armazenamento das gravações</td><td>Mensal, por volume</td><td class="n">Centavos por consulta guardada</td></tr>
           <tr><td>E-mail e notificações</td><td>Mensal</td><td class="n">R$ 0 a 100 por mês</td></tr>
           <tr><td>WhatsApp oficial (Completa)</td><td>Por conversa</td><td class="n">Conforme uso</td></tr>
           <tr><td>Gateway de pagamento</td><td>Por transação</td><td class="n">% da venda</td></tr>
           <tr><td>Receita digital (Intermediária e Completa)</td><td>Mensal</td><td class="n">Conforme plano</td></tr>
           <tr><td>Domínio</td><td>Anual</td><td class="n">≈ R$ 40 por ano</td></tr>
         </tbody></table>
-        <p class="fine">O vídeo é cobrado pelo fornecedor por minuto de uso: uma consulta de 30 minutos custa poucos reais, e 10 consultas ficam em torno de R$ 10 a R$ 30 no mês. Alguns fornecedores têm uma cota gratuita mensal. Não há cobrança por consulta da plataforma. Valores de referência, confirmados no planejamento. Sem taxas de lojas de apps, porque o app é instalado pelo site.</p>
+        <p class="fine">Exemplo com consultas de 30 minutos gravadas: 10 consultas por mês custam cerca de R$ 25 no total (vídeo, gravação e armazenamento); 100 consultas, cerca de R$ 250. A plataforma não cobra nada por consulta. Fornecedores cobram em dólar; considerado US$ 1 = R$ 5,50. Valores de referência, confirmados no planejamento. Sem taxas de lojas de apps, porque o app é instalado pelo site.</p>
       </div>
     </div>
 
@@ -699,7 +700,7 @@ const S=[
   ['Agendas e agendamento',I,'Essencial: agenda de 1 médico; Intermediária e Completa: agendas individuais'],['Reagendamento de consultas',I],
   ['Teleconsulta por vídeo',T,'Em todas as opções; serviço de vídeo cobrado por uso'],
   ['Prontuário eletrônico com acesso restrito',M],['Integração com prescrição digital',T,'Intermediária e Completa; plataforma de receita digital com assinatura ICP-Brasil'],
-  ['Gravação das consultas',O,'Adicional de R$ 3.000, pagamento único, + armazenamento mensal por uso; com aceite do paciente, criptografia e acesso restrito'],
+  ['Gravação das consultas',O,'Adicional de R$ 3.000, pagamento único, + cerca de R$ 2 a 3 por consulta gravada, pagos ao fornecedor; com aceite do paciente, criptografia e acesso restrito'],
   ['Receita gera o pedido do produto automaticamente',M,'O paciente revisa e confirma; ele pode recusar ou escolher outro fornecedor'],
   ['Contato entre médico e paciente só pela plataforma',M,'Telefone e e-mail ocultos, conversa e retorno pela plataforma; a cláusula com os médicos fica no contrato da contratante. O paciente mantém acesso à própria receita'],
   ['Comissão ao médico por produto prescrito',N,'Vedado pelo Código de Ética Médica; os médicos recebem valor fixo por consulta'],
