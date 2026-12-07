@@ -157,15 +157,16 @@ details.sec summary:focus-visible{outline:3px solid var(--or);outline-offset:-3p
 @media(max-width:640px){.gh,.gr{grid-template-columns:110px minmax(0,1fr)}.gh .ticks span:nth-child(even){visibility:hidden}}
 
 /* investimento */
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
 .plan{border-radius:26px;padding:clamp(22px,3vw,30px);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:12px}
+.plan.ess{border:2px solid var(--or);background:rgba(236,107,30,.08)}
 .plan.best{background:linear-gradient(150deg,#ef7428,#c94a22);border:0;box-shadow:0 30px 80px rgba(236,107,30,.28);color:#fff}
 .plan h3{font-size:26px;color:#fff}
 .plan .v{font-family:Anton,Impact,sans-serif;font-size:clamp(46px,5vw,60px);line-height:1;color:#fff;white-space:nowrap}
 .plan p{font-size:15px;color:#c9c2ba;margin:0}.plan.best p{color:#fff3ea}
 .plan ul{margin:0;padding-left:18px;font-size:15px;display:grid;gap:5px;color:#d9d2ca}.plan.best ul{color:#fff}
 .plan .t-gr{background:rgba(255,255,255,.12);color:#fff}.plan .tag{align-self:flex-start;white-space:normal}
-@media(max-width:980px){.plans{grid-template-columns:1fr}}
+@media(max-width:760px){.plans{grid-template-columns:1fr}}
 .costs{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
 .box{border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:24px;background:rgba(255,255,255,.04)}
 .box h3{font-size:22px;color:#fff;margin-bottom:14px}
@@ -244,8 +245,8 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
       </div>
     </div>
     <div class="sum rv">
-      <div><b>3 cenários</b><span>Web completa, web com apps, ou apps numa segunda etapa, como você pediu.</span></div>
-      <div><b>A partir de R$ 36 mil</b><span>Web completa com todos os painéis, em 12 semanas e pagamento por entregas.</span></div>
+      <div><b>4 cenários</b><span>Uma versão essencial para lançar rápido, e os três cenários completos que você pediu.</span></div>
+      <div><b>A partir de R$ 15 mil</b><span>Lançamento em até 6 semanas, com evolução para a plataforma completa quando o negócio validar.</span></div>
       <div><b>Tudo em seu nome</b><span>Código, banco de dados e contas são seus. Sem fidelidade e sem dependência da CWB.</span></div>
     </div>
   </div>
@@ -376,7 +377,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
 <section class="band alt" id="escopo">
   <div class="wrap">
     <div class="rv"><h2>Escopo completo, item por item</h2>
-    <p class="lead">Cada funcionalidade do seu pedido está classificada como você solicitou. Clique em cada seção para ver os itens.</p></div>
+    <p class="lead">Cada funcionalidade do seu pedido está classificada como você solicitou, considerando o cenário A. Clique em cada seção para ver os itens. O Cenário Essencial inclui apenas os itens listados no card dele, em Investimento.</p></div>
     <div class="legend rv">
       <span class="tag t-ok">Inclusa</span><span class="tag t-or">Cenários B e C</span><span class="tag t-gr">Opcional</span><span class="tag t-wa">Dependente de terceiros</span><span class="tag t-no">Não contemplada</span>
     </div>
@@ -458,6 +459,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <div class="rv"><h2>Cronograma por etapas</h2>
     <p class="lead">Cada etapa termina com uma entrega homologada por você, e os pagamentos acompanham essas entregas.</p></div>
     <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="false" data-g="E" id="tab-E">Essencial · 6 semanas</button>
       <button role="tab" aria-selected="true" data-g="A" id="tab-A">Cenário A · 12 semanas</button>
       <button role="tab" aria-selected="false" data-g="B" id="tab-B">Cenário B · 20 semanas</button>
       <button role="tab" aria-selected="false" data-g="C" id="tab-C">Cenário C · 12 + 10 semanas</button>
@@ -472,6 +474,13 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <div class="rv"><h2>Investimento</h2>
     <p class="lead">Valores fechados de desenvolvimento, com custos mensais e de terceiros separados, como você pediu.</p></div>
     <div class="plans">
+      <div class="plan ess rv">
+        <span class="tag t-gr">Cenário Essencial · Para lançar rápido</span>
+        <h3>Plataforma web essencial</h3>
+        <div class="v">R$ 15.000</div>
+        <p>Até 6 semanas · o primeiro passo do modelo recomendado</p>
+        <ul><li>Cadastro do paciente, envio de receita e documentos</li><li>Acompanhamento da autorização da Anvisa</li><li>Agenda de 1 médico e teleconsulta por vídeo</li><li>Solicitação de produto ao importador, sem carrinho</li><li>Pagamento de consulta e assessoria por Pix e cartão</li><li>Painel admin, LGPD básica e 30 dias de suporte</li><li>Manutenção: R$ 990/mês após a entrega</li><li>Evolução para o cenário A: R$ 24.000</li></ul>
+      </div>
       <div class="plan best rv">
         <span class="tag t-gr">Cenário A · Recomendado para começar</span>
         <h3>Plataforma web completa</h3>
@@ -500,7 +509,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
         <h3>Custo total estimado</h3>
         <div class="bars" id="bars"></div>
         <div class="key"><span><i class="s12"></i>Primeiros 12 meses</span><span><i class="s24"></i>Primeiros 24 meses</span></div>
-        <p class="fine">Inclui desenvolvimento, manutenção a partir da entrega e custos de terceiros estimados (média de R$ 650/mês no cenário A e R$ 750/mês com apps, mais as taxas das lojas).</p>
+        <p class="fine">Inclui desenvolvimento, manutenção a partir da entrega e custos de terceiros estimados (média de R$ 500/mês no Essencial, R$ 650/mês no cenário A e R$ 750/mês com apps, mais as taxas das lojas).</p>
       </div>
       <div class="box rv">
         <h3>Custos de terceiros (em seu nome)</h3>
@@ -519,7 +528,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
       </div>
     </div>
 
-    <div class="rv" style="margin-top:46px"><h3 style="font-size:28px;color:#fff">Pagamento vinculado às entregas (cenário A)</h3></div>
+    <div class="rv" style="margin-top:46px"><h3 style="font-size:28px;color:#fff">Pagamento vinculado às entregas (cenário A)</h3><p style="color:#c4bdb5;margin-top:8px">No Cenário Essencial: 50% na assinatura (R$ 7.500) e 50% na entrega homologada (R$ 7.500).</p></div>
     <div class="pay">
       <div class="rv"><b>R$ 4.000</b><span>Levantamento e protótipos, descontado do total</span></div>
       <div class="rv"><b>R$ 8.000</b><span>Assinatura do contrato de desenvolvimento</span></div>
@@ -642,6 +651,7 @@ document.getElementById('mx').innerHTML=S.map(([t,items],k)=>{
 }).join('');
 
 const G={
+ E:{w:6,rows:[['Planejamento e design','Telas aprovadas com a sua marca',0,1,''],['Cadastro e documentos','Login, receita, documentos e autorização Anvisa',1,3,''],['Consulta e pagamento','Agenda, vídeo, solicitações, Pix e cartão',3,5,''],['Testes e lançamento','Painel admin, treinamento e publicação',5,6,'ms']]},
  A:{w:12,rows:[['Levantamento e protótipos','Mapa funcional aprovado',0,2,''],['Entrega 1: base','Cadastros, perfis, painéis, documentos e agendas',2,6,''],['Entrega 2: atendimento','Vídeo, prontuário, receita, pagamentos e notificações',6,9,''],['Entrega 3: operação','Parceiros, relatórios, auditoria e conciliação',9,11,''],['Homologação e lançamento','Testes, treinamento e publicação',11,12,'ms']]},
  B:{w:20,rows:[['Levantamento e protótipos','Web e apps',0,2,''],['Entrega 1: base','Cadastros, perfis e painéis',2,6,''],['Entrega 2: atendimento','Vídeo, prontuário e pagamentos',6,9,''],['Entrega 3: operação','Parceiros, relatórios e auditoria',9,11,''],['Apps Android e iOS','Construídos sobre a mesma API',8,17,'app'],['Lojas e homologação','Revisão do Google e da Apple',17,20,'ms']]},
  C:{w:22,rows:[['Etapa 1: cenário A completo','Web no ar na semana 12',0,12,''],['Operação e validação','Você usa a plataforma e coleta retorno',12,14,''],['Etapa 2: apps','Android e iOS sobre a base existente',13,20,'app'],['Lojas e lançamento','Revisão do Google e da Apple',20,22,'ms']]}
@@ -656,7 +666,7 @@ const drawG=k=>{const g=G[k];
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>drawG(b.dataset.g)));
 drawG('A');
 
-const C=[['Cenário A',58950,89550],['Cenário B',87450,127000],['Cenário C',93850,133400]];
+const C=[['Essencial',29900,47780],['Cenário A',58950,89550],['Cenário B',87450,127000],['Cenário C',93850,133400]];
 const brl=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
 const mx=133400;
 document.getElementById('bars').innerHTML=C.map(([n,a,b])=>`<div><div class="lbl"><span>${n}</span><b>${brl(a)} · ${brl(b)}</b></div><div class="b"><span class="s24" style="width:${b/mx*100}%"></span><span class="s12" style="width:${a/mx*100}%"></span></div></div>`).join('');
