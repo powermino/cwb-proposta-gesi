@@ -29,7 +29,7 @@ p{margin:0 0 12px;max-width:68ch}
 .glow{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
 .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
 .tag{display:inline-block;font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;white-space:nowrap}
-.t-ok{background:var(--okb);color:var(--ok)}.t-co{background:#fde3d2;color:#a8431a}.t-no{background:var(--nob);color:var(--no)}.t-wa{background:var(--wab);color:var(--wa)}.t-or{background:linear-gradient(120deg,var(--or),var(--or2));color:#fff}.t-gr{background:#ece6df;color:#4c4f56}
+.t-ok{background:var(--okb);color:var(--ok)}.t-co{background:#fde3d2;color:#a8431a}.t-mi{background:#dff0f3;color:#1f6b78}.t-no{background:var(--nob);color:var(--no)}.t-wa{background:var(--wab);color:var(--wa)}.t-or{background:linear-gradient(120deg,var(--or),var(--or2));color:#fff}.t-gr{background:#ece6df;color:#4c4f56}
 @media(prefers-reduced-motion:no-preference){.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}}
 
 /* hero */
@@ -173,7 +173,7 @@ details.sec summary:focus-visible{outline:3px solid var(--or);outline-offset:-3p
 @media(max-width:560px){.pwa{grid-template-columns:1fr}}
 
 /* investimento */
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
 .plan{border-radius:26px;padding:clamp(22px,3vw,30px);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:12px}
 .plan.ess{border:2px solid var(--or);background:rgba(236,107,30,.08)}
 .plan.best{background:linear-gradient(150deg,#ef7428,#c94a22);border:0;box-shadow:0 30px 80px rgba(236,107,30,.28);color:#fff}
@@ -182,7 +182,7 @@ details.sec summary:focus-visible{outline:3px solid var(--or);outline-offset:-3p
 .plan p{font-size:15px;color:#c9c2ba;margin:0}.plan.best p{color:#fff3ea}
 .plan ul{margin:0;padding-left:18px;font-size:15px;display:grid;gap:5px;color:#d9d2ca}.plan.best ul{color:#fff}
 .plan .t-gr{background:rgba(255,255,255,.12);color:#fff}.plan .tag{align-self:flex-start;white-space:normal}
-@media(max-width:760px){.plans{grid-template-columns:1fr}}
+@media(max-width:1000px){.plans{grid-template-columns:1fr}}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}@media(max-width:1000px){.grid3{grid-template-columns:1fr}}.plan.dk{background:rgba(255,255,255,.04)}
 .costs{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
 .box{border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:24px;background:rgba(255,255,255,.04)}
 .box h3{font-size:22px;color:#fff;margin-bottom:14px}
@@ -261,7 +261,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
       </div>
     </div>
     <div class="sum rv">
-      <div><b>2 opções</b><span>Uma essencial para lançar rápido e uma completa, as duas com experiência de loja e app no celular.</span></div>
+      <div><b>3 opções</b><span>Essencial, Intermediária e Completa, todas com experiência de loja e app no celular.</span></div>
       <div><b>A partir de R$ 15 mil</b><span>No ar em até 6 semanas, com evolução para a versão completa quando o negócio validar.</span></div>
       <div><b>Tudo em seu nome</b><span>Código, banco de dados e contas são seus. Sem fidelidade e sem dependência da CWB.</span></div>
     </div>
@@ -326,7 +326,8 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
 <section class="band alt" id="modelo">
   <div class="wrap">
     <div class="rv"><h2>Três modelos possíveis, um recomendado</h2>
-    <p class="lead">Comparamos os caminhos pelo que mais importa agora: rapidez para lançar, investimento necessário e risco regulatório.</p></div>
+    <p class="lead">Comparamos os caminhos pelo que mais importa agora: rapidez para lançar, investimento necessário e risco regulatório.</p>
+    <div class="callout" style="margin-top:20px"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></svg><div><b>Importante:</b> estes são <b>modelos de negócio</b>, e as barras de investimento mostram quanto custa montar a <b>sua operação</b> em cada caminho (abrir uma farmácia, por exemplo). Não são os preços da plataforma. As três opções de preço, na seção Investimento, são todas do modelo recomendado. <b>O seu caso, com produto finalizado de um único fornecedor no exterior, se encaixa exatamente nele.</b></div></div></div>
     <div class="models">
       <div class="model best rv">
         <span class="tag t-or">Recomendado</span>
@@ -390,7 +391,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
       <div>
         <ol class="flow">
           <li><div><b>Catálogo para quem tem receita</b><span>Produtos com foto, composição, concentração e documentação, visíveis só para pacientes com prescrição válida.</span></div></li>
-          <li><div><b>Botão "Solicitar produto"</b><span>O paciente escolhe e confirma. A plataforma gera o pedido de importação no nome dele, já com receita e autorização da Anvisa. Na opção Completa, o pedido já chega pronto ao fim da consulta.</span></div></li>
+          <li><div><b>Botão "Solicitar produto"</b><span>O paciente escolhe e confirma. A plataforma gera o pedido de importação no nome dele, já com receita e autorização da Anvisa. Nas opções Intermediária e Completa, o pedido já chega pronto ao fim da consulta.</span></div></li>
           <li><div><b>Pagamentos separados</b><span>O produto é pago ao fornecedor ou importador parceiro, e a assessoria é paga à sua plataforma.</span></div></li>
           <li><div><b>Acompanhamento até a entrega</b><span>Status do pedido, rastreio e alertas de documentos, tudo no celular do paciente.</span></div></li>
         </ol>
@@ -403,7 +404,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     </div>
     <div class="pwa rv">
       <div class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg></div>
-      <div><h3>Um app no celular, direto pelo site</h3><p>Nas duas opções, o paciente instala a plataforma no celular, no Android e no iPhone, com ícone na tela inicial e tela cheia. Na opção Completa, ela também envia notificações. Tudo isso sem passar pelas lojas e sem esperar aprovação do Google ou da Apple.</p></div>
+      <div><h3>Um app no celular, direto pelo site</h3><p>Em todas as opções, o paciente instala a plataforma no celular, no Android e no iPhone, com ícone na tela inicial e tela cheia. Nas opções Intermediária e Completa, ela também envia notificações. Tudo isso sem passar pelas lojas e sem esperar aprovação do Google ou da Apple.</p></div>
     </div>
   </div>
 </section>
@@ -424,8 +425,8 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
         <small>Receita mensal estimada da plataforma</small>
         <div class="big" id="r-mes">R$ 0</div>
         <small id="r-pay">Retorno do investimento</small>
-        <div class="fig" id="fig"><svg role="img" aria-label="Receita acumulada em 12 meses comparada ao investimento da opção Completa"></svg></div>
-        <small>Linha laranja: receita acumulada menos custos mensais. Linha tracejada: investimento da opção Completa (R$ 34.000).</small>
+        <div class="fig" id="fig"><svg role="img" aria-label="Receita acumulada em 12 meses comparada ao investimento da opção Intermediária"></svg></div>
+        <small>Linha laranja: receita acumulada menos custos mensais. Linha tracejada: investimento da opção Intermediária (R$ 25.000).</small>
       </div>
     </div>
     <p class="fine">Simulação ilustrativa com os números que você escolher. Não é uma projeção de resultados.</p>
@@ -437,18 +438,18 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <div class="rv"><h2>Escopo completo, item por item</h2>
     <p class="lead">Cada funcionalidade do seu pedido está classificada como você solicitou, mostrando em qual opção ela entra. Clique em cada seção para ver os itens.</p></div>
     <div class="legend rv">
-      <span class="tag t-ok">Inclusa nas duas</span><span class="tag t-co">Inclusa na Completa</span><span class="tag t-gr">Opcional</span><span class="tag t-wa">Dependente de terceiros</span><span class="tag t-no">Não contemplada</span>
+      <span class="tag t-ok">Inclusa em todas</span><span class="tag t-mi">Intermediária e Completa</span><span class="tag t-co">Só na Completa</span><span class="tag t-gr">Opcional</span><span class="tag t-wa">Dependente de terceiros</span><span class="tag t-no">Não contemplada</span>
     </div>
     <div class="mx" id="mx"></div>
     <div class="rv" style="margin-top:44px"><h3 style="font-size:clamp(24px,2.8vw,32px)">Módulos opcionais</h3></div>
     <div class="opt">
-      <div class="card rv" style="border:2px solid var(--or)"><b>Gravação das consultas</b><span>Todas as teleconsultas gravadas e guardadas com criptografia, acesso restrito e aceite do paciente antes de cada consulta. Disponível nas duas opções.</span><strong>R$ 3.000 + armazenamento</strong></div>
+      <div class="card rv" style="border:2px solid var(--or)"><b>Gravação das consultas</b><span>Todas as teleconsultas gravadas e guardadas com criptografia, acesso restrito e aceite do paciente antes de cada consulta. Disponível em todas as opções.</span><strong>R$ 3.000 + armazenamento</strong></div>
       <div class="card rv"><b>Identidade visual completa</b><span>Logotipo, paleta, tipografia e manual da marca Cannabis Livre.</span><strong>R$ 3.500</strong></div>
       <div class="card rv"><b>Validação de identidade automática</b><span>Integração com serviço de biometria e documento. O fornecedor cobra por verificação.</span><strong>R$ 2.500 + uso</strong></div>
       <div class="card rv"><b>Integração por API</b><span>Com importador ou transportadora que ofereça API. Valor por integração.</span><strong>R$ 3.000</strong></div>
       <div class="card rv"><b>Módulo farmácia parceira</b><span>Encaminhamento da receita, status do pedido e painel da farmácia.</span><strong>R$ 6.000</strong></div>
       <div class="card rv"><b>Apps nas lojas</b><span>Versões para Play Store e App Store, se no futuro fizer sentido estar nas lojas.</span><strong>Sob consulta</strong></div>
-      <div class="card rv"><b>Notificações por WhatsApp na Essencial</b><span>Lembretes e avisos de pedido pelo WhatsApp oficial, antes da evolução para a Completa.</span><strong>R$ 1.500</strong></div>
+      <div class="card rv"><b>WhatsApp na Essencial ou na Intermediária</b><span>Lembretes e avisos de pedido pelo WhatsApp oficial, antes da evolução para a Completa.</span><strong>R$ 1.500</strong></div>
       <div class="card rv"><b>Fluxo automático na Essencial</b><span>Receita digital integrada que já gera o pedido do produto ao fim da consulta.</span><strong>R$ 2.500</strong></div>
       <div class="card rv"><b>Teste de invasão independente</b><span>Realizado por empresa especializada em segurança.</span><strong>Orçamento do especialista</strong></div>
     </div>
@@ -521,6 +522,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     <p class="lead">Cada etapa termina com uma entrega homologada por você, e os pagamentos acompanham essas entregas.</p></div>
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-g="E" id="tab-E">Essencial · 6 semanas</button>
+      <button role="tab" aria-selected="false" data-g="M" id="tab-M">Intermediária · 9 semanas</button>
       <button role="tab" aria-selected="false" data-g="A" id="tab-A">Completa · 12 semanas</button>
     </div>
     <div class="gantt rv" id="gantt"></div>
@@ -531,7 +533,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
   <div class="glow" style="width:520px;height:520px;background:#EC6B1E;opacity:.22;right:-120px;bottom:-260px"></div>
   <div class="wrap">
     <div class="rv"><h2>Investimento</h2>
-    <p class="lead">Duas opções com valor fechado. As duas já seguem o modelo permitido, com experiência de loja e app no celular. A Essencial pode evoluir para a Completa depois, sem perder nada.</p></div>
+    <p class="lead">Três opções com valor fechado, todas no modelo recomendado, com experiência de loja e app no celular. Qualquer uma pode evoluir para a seguinte depois, sem perder nada.</p></div>
     <div class="plans">
       <div class="plan ess rv">
         <span class="tag t-gr">Opção 1 · Essencial · Para lançar rápido</span>
@@ -548,26 +550,41 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
           <li>Gestão de pedidos com rastreio e avisos por e-mail</li>
           <li>Painel administrativo, LGPD e garantia de 90 dias</li>
         </ul>
-        <p><b style="color:#fff">Manutenção:</b> R$ 990/mês após a entrega · <b style="color:#fff">Evolução para a Completa:</b> R$ 22.000 · <b style="color:#fff">Gravação das consultas:</b> + R$ 3.000</p>
+        <p><b style="color:#fff">Manutenção:</b> R$ 990/mês · <b style="color:#fff">Gravação das consultas:</b> + R$ 3.000 · <b style="color:#fff">Evolução para a Intermediária:</b> R$ 12.000</p>
       </div>
       <div class="plan best rv">
-        <span class="tag t-gr">Opção 2 · Completa · Recomendada</span>
+        <span class="tag t-gr">Opção 2 · Intermediária · Ideal para o seu caso</span>
+        <h3>Plataforma intermediária</h3>
+        <div class="v">R$ 25.000</div>
+        <p>No ar em 9 semanas</p>
+        <ul>
+          <li>Tudo da Essencial, mais:</li>
+          <li>Vários médicos, com validação do CRM, agendas e painel do médico</li>
+          <li>Prontuário eletrônico e receita digital integrada</li>
+          <li>Fim da consulta: a receita já gera o pedido pronto para o paciente confirmar</li>
+          <li>Contato entre médico e paciente só pela plataforma, com dados ocultos</li>
+          <li>Painel do seu fornecedor para ver pedidos e atualizar o status</li>
+          <li>Alertas de vencimento de receitas e autorizações</li>
+          <li>Notificações no celular e relatório mensal por médico para o repasse</li>
+        </ul>
+        <p><b>Manutenção:</b> R$ 1.400/mês · <b>Gravação das consultas:</b> + R$ 3.000 · <b>Evolução para a Completa:</b> R$ 12.000</p>
+      </div>
+      <div class="plan dk rv">
+        <span class="tag t-gr">Opção 3 · Completa · Para operar em escala</span>
         <h3>Plataforma completa</h3>
         <div class="v">R$ 34.000</div>
         <p>No ar em 12 semanas</p>
         <ul>
-          <li>Tudo da Essencial, mais:</li>
-          <li>Vários médicos, com validação do CRM e agendas próprias</li>
-          <li>Prontuário eletrônico e receita digital integrada</li>
-          <li>Fim da consulta: a receita já gera o pedido pronto para o paciente confirmar</li>
-          <li>Contato entre médico e paciente só pela plataforma, com dados ocultos</li>
-          <li>Painéis do médico, do paciente, dos parceiros e admin</li>
-          <li>Repasses aos médicos, comissões, estornos e conciliação</li>
-          <li>Alertas de vencimento, lembretes e WhatsApp oficial</li>
-          <li>Notificações no celular, relatórios e cadastro de lotes</li>
-          <li>Autenticação em dois fatores, auditoria e três ambientes</li>
+          <li>Tudo da Intermediária, mais:</li>
+          <li>Repasse automático aos médicos pelo gateway</li>
+          <li>Estornos e conciliação financeira automáticos</li>
+          <li>Relatórios comerciais e financeiros completos</li>
+          <li>WhatsApp oficial para lembretes e avisos</li>
+          <li>Vários parceiros, controle de lotes e permissões por perfil</li>
+          <li>Autenticação em dois fatores e trilha de auditoria</li>
+          <li>Ambientes de desenvolvimento, homologação e produção</li>
         </ul>
-        <p><b>Manutenção:</b> R$ 1.700/mês após a entrega · <b>Gravação das consultas:</b> + R$ 3.000</p>
+        <p><b style="color:#fff">Manutenção:</b> R$ 1.700/mês · <b style="color:#fff">Gravação das consultas:</b> + R$ 3.000</p>
       </div>
     </div>
 
@@ -576,17 +593,18 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
         <h3>Custo total estimado</h3>
         <div class="bars" id="bars"></div>
         <div class="key"><span><i class="s12"></i>Primeiros 12 meses</span><span><i class="s24"></i>Primeiros 24 meses</span></div>
-        <p class="fine">Inclui desenvolvimento, manutenção a partir da entrega e custos de terceiros estimados (média de R$ 500/mês na Essencial e R$ 650/mês na Completa).</p>
+        <p class="fine">Inclui desenvolvimento, manutenção a partir da entrega e custos de terceiros estimados (média de R$ 500/mês na Essencial, R$ 600/mês na Intermediária e R$ 650/mês na Completa).</p>
       </div>
       <div class="box rv">
         <h3>Custos de terceiros (em seu nome)</h3>
         <table class="stack"><thead><tr><th>Serviço</th><th>Tipo</th><th>Estimativa</th></tr></thead><tbody>
           <tr><td>Nuvem, banco e CDN</td><td>Mensal</td><td class="n">R$ 250 a 500</td></tr>
           <tr><td>Vídeo da teleconsulta</td><td>Por uso</td><td class="n">R$ 50 a 250</td></tr>
+          <tr><td>Armazenamento das gravações</td><td>Por uso</td><td class="n">Conforme volume</td></tr>
           <tr><td>E-mail e notificações</td><td>Mensal</td><td class="n">R$ 0 a 100</td></tr>
           <tr><td>WhatsApp oficial (Completa)</td><td>Por conversa</td><td class="n">Conforme uso</td></tr>
           <tr><td>Gateway de pagamento</td><td>Por transação</td><td class="n">% da venda</td></tr>
-          <tr><td>Receita digital (Completa)</td><td>Mensal</td><td class="n">Conforme plano</td></tr>
+          <tr><td>Receita digital (Intermediária e Completa)</td><td>Mensal</td><td class="n">Conforme plano</td></tr>
           <tr><td>Domínio</td><td>Anual</td><td class="n">≈ R$ 40</td></tr>
         </tbody></table>
         <p class="fine">Valores de referência que mudam conforme o fornecedor e o volume de uso. Serão confirmados no planejamento. Sem taxas de lojas de apps, porque o app é instalado pelo site.</p>
@@ -594,15 +612,21 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
     </div>
 
     <div class="rv" style="margin-top:46px"><h3 style="font-size:28px;color:#fff">Pagamento vinculado às entregas</h3></div>
-    <div class="grid2" style="margin-top:18px">
-      <div class="box rv"><h3>Opção Essencial</h3>
+    <div class="grid3">
+      <div class="box rv"><h3>Essencial</h3>
         <table class="stack"><thead><tr><th>Parcela</th><th>Quando</th><th>Valor</th></tr></thead><tbody>
           <tr><td>1ª</td><td>Assinatura do contrato</td><td class="n">R$ 7.500</td></tr>
           <tr><td>2ª</td><td>Entrega homologada</td><td class="n">R$ 7.500</td></tr>
         </tbody></table></div>
-      <div class="box rv"><h3>Opção Completa</h3>
+      <div class="box rv"><h3>Intermediária</h3>
         <table class="stack"><thead><tr><th>Parcela</th><th>Quando</th><th>Valor</th></tr></thead><tbody>
-          <tr><td>1ª</td><td>Assinatura e início do planejamento</td><td class="n">R$ 8.500</td></tr>
+          <tr><td>1ª</td><td>Assinatura do contrato</td><td class="n">R$ 10.000</td></tr>
+          <tr><td>2ª</td><td>Entrega 1 homologada</td><td class="n">R$ 7.500</td></tr>
+          <tr><td>3ª</td><td>Aceite final e lançamento</td><td class="n">R$ 7.500</td></tr>
+        </tbody></table></div>
+      <div class="box rv"><h3>Completa</h3>
+        <table class="stack"><thead><tr><th>Parcela</th><th>Quando</th><th>Valor</th></tr></thead><tbody>
+          <tr><td>1ª</td><td>Assinatura do contrato</td><td class="n">R$ 8.500</td></tr>
           <tr><td>2ª</td><td>Entrega 1 homologada</td><td class="n">R$ 8.500</td></tr>
           <tr><td>3ª</td><td>Entrega 2 homologada</td><td class="n">R$ 8.500</td></tr>
           <tr><td>4ª</td><td>Aceite final e lançamento</td><td class="n">R$ 8.500</td></tr>
@@ -635,7 +659,7 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
       <div class="card rv"><b>Contas em nome da empresa</b><span>Domínio, nuvem, gateway e demais serviços serão abertos no nome da sua empresa, para que tudo fique sob o seu controle.</span></div>
     </div>
     <div class="steps">
-      <div class="st rv"><b>Escolha da opção</b><span>Você escolhe a Essencial ou a Completa e os módulos opcionais.</span></div>
+      <div class="st rv"><b>Escolha da opção</b><span>Você escolhe a Essencial, a Intermediária ou a Completa, e os módulos opcionais.</span></div>
       <div class="st rv"><b>Planejamento</b><span>Requisitos, mapa funcional e protótipos das telas.</span></div>
       <div class="st rv"><b>Contrato</b><span>Escopo aprovado, critérios de aceite e cronograma final.</span></div>
       <div class="st rv"><b>Desenvolvimento</b><span>Entregas homologadas por etapa até o lançamento.</span></div>
@@ -653,48 +677,48 @@ footer h2{color:#fff;margin-bottom:10px}footer p{margin:0 auto;font-size:15px}
 
 <script>
 {
-const I='ok',P='co',O='gr',T='wa',N='no';
-const L={ok:'Inclusa nas duas',co:'Inclusa na Completa',gr:'Opcional',wa:'Dependente de terceiros',no:'Não contemplada'};
+const I='ok',M='mi',P='co',O='gr',T='wa',N='no';
+const L={ok:'Inclusa em todas',mi:'Intermediária e Completa',co:'Só na Completa',gr:'Opcional',wa:'Dependente de terceiros',no:'Não contemplada'};
 const S=[
  ['Plataforma e interfaces',[
   ['Plataforma web responsiva',I],['App instalável no celular, pelo site',I,'Android e iPhone, com ícone na tela inicial, sem passar pelas lojas'],
   ['Aplicativos nas lojas (Play Store e App Store)',N,'Substituídos pelo app instalável; podem ser orçados no futuro'],
   ['Publicação nas lojas',N,'Não se aplica nesta proposta'],
   ['UX/UI personalizado',I],['Identidade visual personalizada',O,'Módulo opcional de R$ 3.500'],
-  ['Painel administrativo',I,'Essencial: painel simples; Completa: painel completo'],['Painel exclusivo para médicos',P,'Na Essencial, o médico usa uma área simples de agenda'],
-  ['Painel exclusivo para pacientes',I],['Painel para importadores e parceiros',P],['Perfis com níveis de acesso e permissões',P]]],
+  ['Painel administrativo',I,'Essencial: painel simples; Intermediária e Completa: painel completo'],['Painel exclusivo para médicos',M,'Na Essencial, o médico usa uma área simples de agenda'],
+  ['Painel exclusivo para pacientes',I],['Painel para o fornecedor e parceiros',M,'Intermediária: painel simples do seu fornecedor; Completa: vários parceiros'],['Perfis com níveis de acesso e permissões',P]]],
  ['Cadastro e gestão de pacientes',[
   ['Cadastro e autenticação',I],['Recuperação de senha',I],
   ['Validação de identidade',I,'Manual pela equipe; automática como módulo opcional'],
   ['Upload e armazenamento de documentos',I],['Upload de prescrições',I],
   ['Cadastro e acompanhamento das autorizações da Anvisa',I,'O pedido é feito pelo paciente no portal do governo; a plataforma registra e acompanha'],
   ['Validação documental',I,'Manual com checklist; automação opcional'],
-  ['Histórico de consultas e pedidos',I],['Acompanhamento da validade dos documentos',P],['Alertas de vencimento de prescrições e autorizações',P]]],
+  ['Histórico de consultas e pedidos',I],['Acompanhamento da validade dos documentos',M],['Alertas de vencimento de prescrições e autorizações',M]]],
  ['Gestão médica e telemedicina',[
-  ['Cadastro de médicos',I,'Essencial: 1 médico; Completa: vários médicos'],['Validação de registros profissionais',P,'Conferência do CRM no cadastro público do CFM'],
-  ['Agendas e agendamento',I,'Essencial: agenda de 1 médico; Completa: agendas individuais'],['Reagendamento de consultas',I],
-  ['Teleconsulta por vídeo',T,'Nas duas opções; serviço de vídeo cobrado por uso'],
-  ['Prontuário eletrônico com acesso restrito',P],['Integração com prescrição digital',T,'Na Completa; plataforma de receita digital com assinatura ICP-Brasil'],
+  ['Cadastro de médicos',I,'Essencial: 1 médico; Intermediária e Completa: vários médicos'],['Validação de registros profissionais',M,'Conferência do CRM no cadastro público do CFM'],
+  ['Agendas e agendamento',I,'Essencial: agenda de 1 médico; Intermediária e Completa: agendas individuais'],['Reagendamento de consultas',I],
+  ['Teleconsulta por vídeo',T,'Em todas as opções; serviço de vídeo cobrado por uso'],
+  ['Prontuário eletrônico com acesso restrito',M],['Integração com prescrição digital',T,'Intermediária e Completa; plataforma de receita digital com assinatura ICP-Brasil'],
   ['Gravação das consultas',O,'Adicional de R$ 3.000 + armazenamento; com aceite do paciente, criptografia e acesso restrito'],
-  ['Receita gera o pedido do produto automaticamente',P,'O paciente revisa e confirma; ele pode recusar ou escolher outro fornecedor'],
-  ['Contato entre médico e paciente só pela plataforma',P,'Telefone e e-mail ocultos, conversa e retorno pela plataforma; a cláusula com os médicos fica no contrato da contratante. O paciente mantém acesso à própria receita'],
+  ['Receita gera o pedido do produto automaticamente',M,'O paciente revisa e confirma; ele pode recusar ou escolher outro fornecedor'],
+  ['Contato entre médico e paciente só pela plataforma',M,'Telefone e e-mail ocultos, conversa e retorno pela plataforma; a cláusula com os médicos fica no contrato da contratante. O paciente mantém acesso à própria receita'],
   ['Comissão ao médico por produto prescrito',N,'Vedado pelo Código de Ética Médica; os médicos recebem valor fixo por consulta'],
-  ['Histórico de atendimentos',I],['Lembretes automáticos',I,'Essencial: por e-mail; Completa: e-mail, WhatsApp e celular'],['Gestão financeira e repasses aos médicos',P,'Divisão automática de pagamento pelo gateway']]],
+  ['Histórico de atendimentos',I],['Lembretes automáticos',I,'Essencial: por e-mail; Intermediária: e-mail e celular; Completa: e-mail, celular e WhatsApp'],['Gestão financeira e repasses aos médicos',P,'Completa: divisão automática pelo gateway; Intermediária: relatório mensal por médico para o repasse']]],
  ['Experiência de loja e operação',[
   ['Catálogo de produtos',I,'Acesso restrito a pacientes com prescrição, sem publicidade ao público'],
-  ['Composição, concentração, apresentação e documentação',I],['Cadastro de fabricantes, fornecedores e importadores',I,'Essencial: cadastro simples; Completa: com painel do parceiro'],
+  ['Composição, concentração, apresentação e documentação',I],['Cadastro de fabricantes, fornecedores e importadores',I,'Pensado para o seu fornecedor único, com espaço para novos parceiros no futuro'],
   ['Botão "Solicitar produto"',I,'Gera o pedido de importação no nome do paciente'],
   ['Controle de lotes e validade',P],['Controle de estoque',N,'Não se aplica: estoque de produto importado não é permitido'],
   ['Carrinho com venda direta do produto pela plataforma',N,'Substituído pela solicitação de importação, que é o formato permitido'],
-  ['Pix e cartão de crédito',T,'Nas duas opções, para consultas e assessoria; depende da aprovação do gateway'],
+  ['Pix e cartão de crédito',T,'Em todas as opções, para consultas e assessoria; depende da aprovação do gateway'],
   ['Confirmação automática de pagamentos',I],['Gestão de pedidos e solicitações',I],
-  ['Comissões e repasses',P],['Cancelamentos e estornos',P],['Conciliação financeira',P],['Relatórios comerciais e financeiros',P],
-  ['Integração com importadores',O,'Por API, quando o parceiro oferecer'],['Integração com operadores logísticos',O,'Por API; rastreio por código já incluso'],
+  ['Comissões e repasses',P],['Cancelamentos e estornos',P],['Conciliação financeira',P],['Relatórios comerciais e financeiros',P,'Intermediária: relatório mensal simples de consultas e pedidos'],
+  ['Integração com o fornecedor',O,'Por API, se o fornecedor oferecer; sem API, ele usa o painel'],['Integração com operadores logísticos',O,'Por API; rastreio por código já incluso'],
   ['Rastreamento de pedidos',I,'Por código de rastreio'],['Histórico e rastreabilidade',I]]],
  ['Comunicação e relacionamento',[
-  ['Notificações no celular',P,'Pelo app instalável'],['WhatsApp Business API',T,'Na Completa; provedor oficial, cobrado por conversa, só mensagens de serviço'],
+  ['Notificações no celular',M,'Pelo app instalável'],['WhatsApp Business API',T,'Na Completa; opcional nas outras. Provedor oficial, cobrado por conversa, só mensagens de serviço'],
   ['Notificações por e-mail',I],['Lembretes de consultas',I],['Atualizações automáticas dos pedidos',I],
-  ['Alertas de vencimento de documentos',P],['Canal de atendimento ao paciente',I,'Essencial: WhatsApp da empresa; Completa: atendimento dentro da plataforma'],['Histórico de atendimento',P]]],
+  ['Alertas de vencimento de documentos',M],['Canal de atendimento ao paciente',I,'Essencial: WhatsApp da empresa; Intermediária e Completa: atendimento dentro da plataforma'],['Histórico de atendimento',P]]],
  ['Arquitetura tecnológica',[
   ['Linguagens, frameworks, backend e banco documentados',I],['APIs desenvolvidas e documentadas',I],['Integrações com sistemas externos',I],
   ['Arquitetura modular e escalável',I],['Separação entre frontend, backend e banco',I],['Inclusão de novos módulos',I],
@@ -730,6 +754,7 @@ document.getElementById('mx').innerHTML=S.map(([t,items],k)=>{
 
 const G={
  E:{w:6,rows:[['Planejamento e design','Telas aprovadas com a sua marca',0,1,''],['Cadastro e documentos','Login, receita, documentos e autorização Anvisa',1,3,''],['Loja e consultas','Catálogo, solicitações, agenda, vídeo e pagamentos',3,5,''],['Testes e lançamento','Painel admin, app instalável e treinamento',5,6,'ms']]},
+ M:{w:9,rows:[['Planejamento e design','Telas aprovadas com a sua marca',0,1,''],['Entrega 1: base','Cadastros, documentos, catálogo, médicos e agendas',1,4,''],['Entrega 2: atendimento','Vídeo, prontuário, receita e pedido automático',4,7,''],['Fornecedor e alertas','Painel do fornecedor, alertas e notificações',7,8,''],['Testes e lançamento','Homologação, treinamento e publicação',8,9,'ms']]},
  A:{w:12,rows:[['Planejamento e protótipos','Mapa funcional aprovado',0,2,''],['Entrega 1: base','Cadastros, perfis, painéis, documentos e catálogo',2,6,''],['Entrega 2: atendimento','Vídeo, prontuário, receita, pagamentos e notificações',6,9,''],['Entrega 3: operação','Parceiros, repasses, relatórios e auditoria',9,11,''],['Homologação e lançamento','Testes, treinamento e publicação',11,12,'ms']]}
 };
 const gEl=document.getElementById('gantt');
@@ -742,7 +767,7 @@ const drawG=k=>{const g=G[k];
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>drawG(b.dataset.g)));
 drawG('E');
 
-const C=[['Essencial',29900,47780],['Completa',55150,83350]];
+const C=[['Essencial',29900,47780],['Intermediária',45000,69000],['Completa',55150,83350]];
 const brl=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
 const mx=83350;
 document.getElementById('bars').innerHTML=C.map(([n,a,b])=>`<div><div class="lbl"><span>${n}</span><b>${brl(a)} · ${brl(b)}</b></div><div class="b"><span class="s24" style="width:${b/mx*100}%"></span><span class="s12" style="width:${a/mx*100}%"></span></div></div>`).join('');
@@ -752,9 +777,9 @@ const svg=document.querySelector('#fig svg');
 const sim=()=>{
   const v={};ids.forEach(i=>{v[i]=+document.getElementById(i).value;document.getElementById('o-'+i).textContent=fmt[i](v[i])});
   const rec=v.pac*v.con*v.pct/100+v.pac*v.adr/100*v.ass;
-  const custo=1700+650,liq=rec-custo,inv=34000;
+  const custo=1400+600,liq=rec-custo,inv=25000;
   document.getElementById('r-mes').textContent=brl(rec);
-  document.getElementById('r-pay').textContent=liq>0?`Já descontados R$ 2.350/mês de manutenção e terceiros, o investimento da opção Completa retorna em cerca de ${Math.ceil(inv/liq)} ${Math.ceil(inv/liq)===1?'mês':'meses'}.`:'Com esses números, a receita ainda não cobre os custos mensais.';
+  document.getElementById('r-pay').textContent=liq>0?`Já descontados R$ 2.000/mês de manutenção e terceiros, o investimento da opção Intermediária retorna em cerca de ${Math.ceil(inv/liq)} ${Math.ceil(inv/liq)===1?'mês':'meses'}.`:'Com esses números, a receita ainda não cobre os custos mensais.';
   const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
   const pts=Array.from({length:13},(_,m)=>m*liq);const top=Math.max(inv*1.15,...pts)*1.12,bot=Math.min(0,...pts);
   const x=m=>14+m/12*(W-28),y=val=>H-14-(val-bot)/(top-bot)*(H-44);
